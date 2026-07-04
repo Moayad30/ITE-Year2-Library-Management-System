@@ -1,0 +1,11 @@
+45444;fsdfsdfs;ls;13;13;0
+978-0-13-110362-7;The C Programming Language;Brian W. Kernighan;1;1;2
+978-0-13-144932-7;The Mythical Man-Month;Frederick P. Brooks Jr.;1;0;4
+978-0-13-235088-4;The Pragmatic Programmer: Your Journey to Mastery;David Thomas;4;1;8
+978-0-13-416091-7;Design Patterns: Elements of Reusable Object-Oriented Software;Erich Gamma;4;3;6
+978-0-13-468599-1;Clean Code: A Handbook of Agile Software Craftsmanship;Robert C. Martin;5;3;8
+978-0-13-597887-5;Refactoring: Improving the Design of Existing Code;Martin Fowler;4;4;1
+978-0-13-765280-8;Introduction to Algorithms;Thomas H. Cormen;6;5;10
+978-0-201-63361-0;The Art of Computer Programming;Donald E. Knuth;2;1;3
+978-0-321-12521-7;Domain-Driven Design;Eric Evans;2;0;5
+9999;Moayad book;GG;1;0;4

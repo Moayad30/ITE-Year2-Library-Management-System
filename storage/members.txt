@@ -1,0 +1,15 @@
+STU-001;Ahmad Al-Hassan;STUDENT;1
+STU-002;Fatima Al-Zahra;STUDENT;3
+STU-003;Omar Khalid;STUDENT;0
+STU-004;Mariam Nasser;STUDENT;1
+STU-005;Yousef Ibrahim;STUDENT;1
+GRD-001;Dr-Sara Al-Amiri;GRADUATE;1
+GRD-002;Prof-Khalid Mansour;GRADUATE;0
+GRD-003;Dr-Nadia Haddad;GRADUATE;1
+GRD-004;Eng-Rami Saleh;GRADUATE;2
+GRD-005;Dr-Layla Qasim;GRADUATE;1
+6666;Ayman;STUDENT;0
+7777;moaazzzzzzzzzzzzzz;STUDENT;0
+5555;kokooooooooooo;GRADUATE;1
+3333;good goodddddddddddddddddd;STUDENT;0
+2222;sosooo;GRADUATE;0

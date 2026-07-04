@@ -1,0 +1,13 @@
+Robert C. Martin;9
+David Thomas;10
+Brian W. Kernighan;2
+Thomas H. Cormen;12
+Erich Gamma;6
+Frederick P. Brooks Jr.;4
+Martin Fowler;1
+Donald E. Knuth;3
+Harold Abelson;0
+Eric Evans;5
+Khder;1
+ls;0
+GG;4
